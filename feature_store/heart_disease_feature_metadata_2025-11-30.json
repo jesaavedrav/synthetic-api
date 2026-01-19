@@ -1,0 +1,267 @@
+{
+  "feature_store_version": "v1",
+  "generated_at_utc": "2025-11-30T06:22:30.675017+00:00",
+  "source_dataset": "/tmp/patient_data_2025-11-30.csv",
+  "row_count": 311,
+  "entity_key": "entity_id",
+  "features": [
+    {
+      "name": "entity_id",
+      "dtype": "object",
+      "description": "Identificador \u00fanico entregado por MESSAGE_ID para rastrear al paciente.",
+      "stats": {
+        "unique": 1,
+        "most_common": "nan"
+      }
+    },
+    {
+      "name": "feature_ts",
+      "dtype": "object",
+      "description": "Fecha/hora de referencia de la fila de features (derivada de INGESTED_AT).",
+      "stats": {
+        "unique": 135,
+        "most_common": "2025-11-11T22:27:30Z"
+      }
+    },
+    {
+      "name": "bmi",
+      "dtype": "float64",
+      "description": "\u00cdndice de masa corporal original normalizado.",
+      "stats": {
+        "mean": 28.67680095512491,
+        "std": 7.191246609374153,
+        "min": 15.06,
+        "max": 57.31
+      }
+    },
+    {
+      "name": "bmi_zscore",
+      "dtype": "float64",
+      "description": "Z-score del BMI dentro del lote procesado.",
+      "stats": {
+        "mean": 5.654640742785363e-16,
+        "std": 1.0,
+        "min": -1.8935244047081798,
+        "max": 3.98167391555593
+      }
+    },
+    {
+      "name": "weight_kg",
+      "dtype": "float64",
+      "description": "Peso en kilogramos.",
+      "stats": {
+        "mean": 84.22410835372249,
+        "std": 24.600973914129842,
+        "min": 36.91,
+        "max": 167.91
+      }
+    },
+    {
+      "name": "height_cm",
+      "dtype": "float64",
+      "description": "Altura en cent\u00edmetros.",
+      "stats": {
+        "mean": 170.37166982795029,
+        "std": 10.919949318953197,
+        "min": 127.0,
+        "max": 203.0
+      }
+    },
+    {
+      "name": "weight_to_height_ratio",
+      "dtype": "float64",
+      "description": "Relaci\u00f3n peso/altura para detectar outliers antropom\u00e9tricos.",
+      "stats": {
+        "mean": 0.49430620999765246,
+        "std": 0.14032968821538738,
+        "min": 0.19025773195876286,
+        "max": 1.1046710526315788
+      }
+    },
+    {
+      "name": "alcohol_units_per_week",
+      "dtype": "float64",
+      "description": "Consumo de alcohol reportado.",
+      "stats": {
+        "mean": 5.25294686222244,
+        "std": 8.78317732611837,
+        "min": 0.0,
+        "max": 30.0
+      }
+    },
+    {
+      "name": "fruit_score",
+      "dtype": "float64",
+      "description": "Porciones promedio de fruta.",
+      "stats": {
+        "mean": 30.97049213397081,
+        "std": 25.43122073671981,
+        "min": 0.0,
+        "max": 120.0
+      }
+    },
+    {
+      "name": "vegetable_score",
+      "dtype": "float64",
+      "description": "Porciones promedio de verduras verdes.",
+      "stats": {
+        "mean": 11.898933905022568,
+        "std": 11.298537763339821,
+        "min": 0.0,
+        "max": 66.0
+      }
+    },
+    {
+      "name": "fried_food_score",
+      "dtype": "float64",
+      "description": "Frecuencia de consumo de frituras/papas.",
+      "stats": {
+        "mean": 4.930927646899358,
+        "std": 5.78361305467032,
+        "min": 0.0,
+        "max": 32.0
+      }
+    },
+    {
+      "name": "fruit_veg_score",
+      "dtype": "float64",
+      "description": "Combinaci\u00f3n aditiva de fruta + verdura.",
+      "stats": {
+        "mean": 42.86942603899338,
+        "std": 28.379463094063528,
+        "min": 0.0,
+        "max": 150.0
+      }
+    },
+    {
+      "name": "exercise_score",
+      "dtype": "float64",
+      "description": "Score ordinal derivado de la columna EXERCISE.",
+      "stats": {
+        "mean": 2.305466237942122,
+        "std": 1.1302022476666023,
+        "min": 0.0,
+        "max": 3.0
+      }
+    },
+    {
+      "name": "general_health_score",
+      "dtype": "float64",
+      "description": "Score ordinal derivado de GENERAL_HEALTH.",
+      "stats": {
+        "mean": 3.3364928909952605,
+        "std": 1.102181829133937,
+        "min": 1.0,
+        "max": 5.0
+      }
+    },
+    {
+      "name": "checkup_recency_score",
+      "dtype": "float64",
+      "description": "Score ordinal seg\u00fan la recencia de chequeos m\u00e9dicos.",
+      "stats": {
+        "mean": 1.270096463022508,
+        "std": 0.9423921125999916,
+        "min": 0.0,
+        "max": 2.0
+      }
+    },
+    {
+      "name": "sex_female",
+      "dtype": "int64",
+      "description": "Indicador binario para sexo femenino.",
+      "stats": {
+        "mean": 0.3311897106109325,
+        "std": 0.47139963118450123,
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    {
+      "name": "sex_male",
+      "dtype": "int64",
+      "description": "Indicador binario para sexo masculino.",
+      "stats": {
+        "mean": 0.34726688102893893,
+        "std": 0.4768687411507408,
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    {
+      "name": "age_midpoint",
+      "dtype": "float64",
+      "description": "Edad estimada (punto medio) seg\u00fan AGE_CATEGORY.",
+      "stats": {
+        "mean": 40.30546623794212,
+        "std": 27.432731844923307,
+        "min": 0.0,
+        "max": 80.0
+      }
+    },
+    {
+      "name": "is_senior",
+      "dtype": "int64",
+      "description": "Indicador para pacientes de 60+ a\u00f1os.",
+      "stats": {
+        "mean": 0.3536977491961415,
+        "std": 0.4788873111044529,
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    {
+      "name": "smoker_risk_score",
+      "dtype": "float64",
+      "description": "Score de riesgo por h\u00e1bito de fumar.",
+      "stats": {
+        "mean": 0.7009646302250804,
+        "std": 0.9557798886350021,
+        "min": 0.0,
+        "max": 2.0
+      }
+    },
+    {
+      "name": "lifestyle_score",
+      "dtype": "float64",
+      "description": "Score agregado de h\u00e1bitos (m\u00e1s alto es mejor).",
+      "stats": {
+        "mean": 0.9221864951768491,
+        "std": 0.5795825847852076,
+        "min": -0.520754723624603,
+        "max": 2.4244787384853392
+      }
+    },
+    {
+      "name": "is_active_lifestyle",
+      "dtype": "int64",
+      "description": "Indicador calculado a partir de exercise/alimentaci\u00f3n/smoking.",
+      "stats": {
+        "mean": 0.5016077170418006,
+        "std": 0.5008032133691839,
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    {
+      "name": "chronic_condition_count",
+      "dtype": "float64",
+      "description": "Cantidad de condiciones cr\u00f3nicas reportadas.",
+      "stats": {
+        "mean": 1.1028938906752412,
+        "std": 0.9914267911716317,
+        "min": 0.0,
+        "max": 4.0
+      }
+    },
+    {
+      "name": "label_heart_disease",
+      "dtype": "object",
+      "description": "Etiqueta objetivo HEART_DISEASE (si est\u00e1 disponible).",
+      "stats": {
+        "unique": 4,
+        "most_common": "No"
+      }
+    }
+  ]
+}
